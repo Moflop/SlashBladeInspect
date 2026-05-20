@@ -1,0 +1,33 @@
+{
+  "draw": {
+    "sounds": [
+      "slashblade_inspect:draw"
+    ],
+    "subtitle": "slashblade_inspect.subtitle.draw"
+  },
+  "quickly_draw": {
+    "sounds": [
+      "slashblade_inspect:quickly_draw"
+    ],
+    "subtitle": "slashblade_inspect.subtitle.quickly_draw"
+  },
+  "spin": {
+    "sounds": [
+      "slashblade_inspect:spin"
+    ],
+    "subtitle": "slashblade_inspect.subtitle.spin"
+  },
+  "shed_sheath": {
+    "sounds": [
+      "slashblade_inspect:shed_sheath"
+    ],
+    "subtitle": "slashblade_inspect.subtitle.shed_sheath"
+  },
+  "hold": {
+    "sounds": [
+      "slashblade_inspect:hold"
+    ],
+    "subtitle": "slashblade_inspect.subtitle.hold"
+  }
+}
+

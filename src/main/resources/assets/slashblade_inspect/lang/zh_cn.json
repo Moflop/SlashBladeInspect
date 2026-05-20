@@ -1,0 +1,10 @@
+{
+  "category.slashblade_inspect": "拔刀剑：视检",
+  "key.slashblade_inspect.inspect": "视检拔刀剑",
+
+  "slashblade_inspect.subtitle.draw": "拔刀",
+  "slashblade_inspect.subtitle.quickly_draw": "快速拔刀",
+  "slashblade_inspect.subtitle.spin": "旋转",
+  "slashblade_inspect.subtitle.shed_sheath": "收刀入鞘",
+  "slashblade_inspect.subtitle.hold": "持刀"
+}

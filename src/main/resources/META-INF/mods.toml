@@ -13,8 +13,7 @@ credits="Furia, 0999312, Arcomit" #可选，鸣谢
 #displayURL = ""
 logoFile= "../logo.png"
 description = '''
-这里写你的MOD描述。
-这是一个拔刀剑附属模组开发模板模组。
+这是一个视检拔刀剑的模组。
 '''
 
 #拔刀剑：重锋(前置)

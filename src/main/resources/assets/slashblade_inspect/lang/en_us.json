@@ -1,0 +1,10 @@
+{
+  "category.slashblade_inspect": "SlashBlade Inspect",
+  "key.slashblade_inspect.inspect": "Inspect SlashBlade",
+
+  "slashblade_inspect.subtitle.draw": "Draw",
+  "slashblade_inspect.subtitle.quickly_draw": "Quick draw",
+  "slashblade_inspect.subtitle.spin": "Spin",
+  "slashblade_inspect.subtitle.shed_sheath": "Sheathe",
+  "slashblade_inspect.subtitle.hold": "Hold"
+}
